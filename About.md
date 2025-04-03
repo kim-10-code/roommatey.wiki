@@ -1,0 +1,1 @@
+# Roommatey – the app that helps people find suitable roommates based on their preferences, location, gender, interests, spoken languages, and more. Users can either create a listing if they’re looking for a roommate for an existing place or browse housing opportunities.
